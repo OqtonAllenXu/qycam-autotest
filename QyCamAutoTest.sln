@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CC848352-24A8-4EBC-BD7C-CAE41B67BAB5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QyCamAutoTest.Core", "src\QyCamAutoTest.Core\QyCamAutoTest.Core.csproj", "{4D4FBCC7-04FB-4DCD-8F80-B25B263A2B0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QyCamAutoTest.Cli", "src\QyCamAutoTest.Cli\QyCamAutoTest.Cli.csproj", "{C932BA41-BA44-4824-A3C0-5E320252FC50}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7ED6BD26-CE61-46C5-AEE4-DEE42A0FB3DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QyCamAutoTest.Core.Tests", "tests\QyCamAutoTest.Core.Tests\QyCamAutoTest.Core.Tests.csproj", "{9B2268B9-BADC-49F5-BAD8-C818FE018D13}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D4FBCC7-04FB-4DCD-8F80-B25B263A2B0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D4FBCC7-04FB-4DCD-8F80-B25B263A2B0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D4FBCC7-04FB-4DCD-8F80-B25B263A2B0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D4FBCC7-04FB-4DCD-8F80-B25B263A2B0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C932BA41-BA44-4824-A3C0-5E320252FC50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C932BA41-BA44-4824-A3C0-5E320252FC50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C932BA41-BA44-4824-A3C0-5E320252FC50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C932BA41-BA44-4824-A3C0-5E320252FC50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B2268B9-BADC-49F5-BAD8-C818FE018D13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B2268B9-BADC-49F5-BAD8-C818FE018D13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B2268B9-BADC-49F5-BAD8-C818FE018D13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B2268B9-BADC-49F5-BAD8-C818FE018D13}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4D4FBCC7-04FB-4DCD-8F80-B25B263A2B0D} = {CC848352-24A8-4EBC-BD7C-CAE41B67BAB5}
+		{C932BA41-BA44-4824-A3C0-5E320252FC50} = {CC848352-24A8-4EBC-BD7C-CAE41B67BAB5}
+		{9B2268B9-BADC-49F5-BAD8-C818FE018D13} = {7ED6BD26-CE61-46C5-AEE4-DEE42A0FB3DF}
+	EndGlobalSection
+EndGlobal

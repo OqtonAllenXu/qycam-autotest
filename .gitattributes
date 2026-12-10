@@ -1,0 +1,18 @@
+# 统一换行符，避免团队协作时整文件 diff
+* text=auto
+
+*.cs      text diff=csharp
+*.csproj  text
+*.sln     text eol=crlf
+*.props   text
+*.ps1     text eol=crlf
+*.json    text
+*.md      text
+
+# 二进制文件不做换行转换
+*.png     binary
+*.jpg     binary
+*.zip     binary
+*.docx    binary
+*.xlsx    binary
+*.pptx    binary

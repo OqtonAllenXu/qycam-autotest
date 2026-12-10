@@ -1,0 +1,19 @@
+<Project>
+
+  <!-- 所有项目共用的编译设置，改这里等于改全部项目 -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningsAsErrors>CS8600;CS8602;CS8603;CS8618</WarningsAsErrors>
+    <Company>QY CAM</Company>
+    <Product>QY CAM Auto Test</Product>
+    <Version>0.1.0</Version>
+    <NeutralLanguage>zh-CN</NeutralLanguage>
+
+    <!-- 输出路径统一，方便打包脚本取文件 -->
+    <BaseOutputPath>$(MSBuildThisFileDirectory)artifacts\bin\</BaseOutputPath>
+  </PropertyGroup>
+
+</Project>
